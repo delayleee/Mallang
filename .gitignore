@@ -1,0 +1,23 @@
+# Local environment variables
+.env
+.env.*
+*.env
+*.env.*
+
+# API keys and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*api[ _-]key*.txt
+credentials*.json
+secrets*.json
+secrets/
+
+# Local personal data
+private-data/
+personal-data/
+
+# Local dependencies and logs
+node_modules/
+*.log
